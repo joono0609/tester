@@ -8,9 +8,9 @@
 | `/boards/:id` | BoardDetailPage | 상세 조회, 삭제 |
 | `/boards/:id/edit` | BoardEditPage | 수정 폼 |
 | `/about` | AboutPage | 정리마당 소개 |
-| `*` | NotFoundPage | 잘못된 페이지 |
 
-```
+
+```mermaid
 graph LR
     NAV[Navbar] -->|홈| H[/]
     NAV -->|게시판| L[/boards]
