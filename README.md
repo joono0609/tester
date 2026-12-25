@@ -10,7 +10,7 @@
 | `/about` | AboutPage | 정리마당 소개 |
 | `*` | NotFoundPage | 잘못된 페이지 |
 
-```mermaid
+```
 graph LR
     NAV[Navbar] -->|홈| H[/]
     NAV -->|게시판| L[/boards]
