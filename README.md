@@ -12,7 +12,7 @@
 
 ```mermaid
 graph LR
-    NAV[Navbar] -->|홈화면| H[/]
+    NAV[Navbar] -->|홈화면|H[/]
     NAV -->|게시판| L[/boards]
     NAV -->|글쓰기| C[/boards/new]
     NAV -->|소개| A[/about]
